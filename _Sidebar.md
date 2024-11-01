@@ -3,7 +3,7 @@
 <h2>📁생산</h2>
 <h4>원칙들<h4>
 <ul>
-  <li><a href="https://github.com/hpwiki/HellPen/wiki/%EC%A3%BC%ED%83%9D-%EA%B3%84%EC%95%BD%ED%95%98%EA%B8%B0" style="text-decoration: none;">어떻게 미친듯이 괜찮은 제품을 디자인하는가</a></li>
+  <li><a href="https://github.com/hpwiki/HellPen/wiki/%EB%8C%80%EB%8B%A8%ED%95%9C-%EC%A0%9C%ED%92%88%EC%9D%84-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%98%EB%8A%94-%EB%B2%95">대단한 제품을 디자인하는 법</a></li>
 </ul>
 
 <h2>🏘️집</h2>
