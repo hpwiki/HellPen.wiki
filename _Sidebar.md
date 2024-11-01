@@ -3,7 +3,7 @@
 <h2>📁생산</h2>
 <h4>원칙들<h4>
 <ul>
-  <li><a href="https://github.com/hpwiki/HellPen/wiki/%EC%A3%BC%ED%83%9D-%EA%B3%84%EC%95%BD%ED%95%98%EA%B8%B0" style="text-decoration: none;">프로덕트 디자인</a></li>
+  <li><a href="https://github.com/hpwiki/HellPen/wiki/%EC%A3%BC%ED%83%9D-%EA%B3%84%EC%95%BD%ED%95%98%EA%B8%B0" style="text-decoration: none;">어떻게 미친듯이 괜찮은 제품을 디자인하는가</a></li>
 </ul>
 
 <h2>🏘️집</h2>
