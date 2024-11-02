@@ -3,7 +3,11 @@
 <h2>📁금융</h2>
 <h4>대출<h4>
 <ul>
-  <li><a href="https://github.com/hpwiki/HellPen/wiki/%EB%8C%80%EB%8B%A8%ED%95%9C-%EC%A0%9C%ED%92%88%EC%9D%84-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%98%EB%8A%94-%EB%B2%95">대출</a></li>
+  <li><a href="https://github.com/hpwiki/HellPen/wiki/%EB%8C%80%EB%8B%A8%ED%95%9C-%EC%A0%9C%ED%92%88%EC%9D%84-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%98%EB%8A%94-%EB%B2%95">담보대출</a></li>
+  <li><a href="https://github.com/hpwiki/HellPen/wiki/%EB%8C%80%EB%8B%A8%ED%95%9C-%EC%A0%9C%ED%92%88%EC%9D%84-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%98%EB%8A%94-%EB%B2%95">전세대출</a></li>
+  <li><a href="https://github.com/hpwiki/HellPen/wiki/%EB%8C%80%EB%8B%A8%ED%95%9C-%EC%A0%9C%ED%92%88%EC%9D%84-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%98%EB%8A%94-%EB%B2%95">신용대출</a></li>
+
+
 </ul>
 
 <h2>🏘️집</h2>
