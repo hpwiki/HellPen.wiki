@@ -4,7 +4,7 @@
 <h4>대출<h4>
 <ul>
   <li><a href="https://github.com/hpwiki/HellPen/wiki/%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C">담보대출</a></li>
-  <li><a href="https://github.com/hpwiki/HellPen/wiki/%EC%A0%84%EC%9B%94%EC%84%B8%EB%8C%80%EC%B6%9C">전세대출</a></li>
+  <li><a href="https://github.com/hpwiki/HellPen/wiki/%EC%A0%84%EC%9B%94%EC%84%B8%EB%8C%80%EC%B6%9C">전월세대출</a></li>
   <li><a href="https://github.com/hpwiki/HellPen/wiki/%EC%8B%A0%EC%9A%A9%EB%8C%80%EC%B6%9C">신용대출</a></li>
 
 
